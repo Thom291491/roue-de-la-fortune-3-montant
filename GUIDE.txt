@@ -1,0 +1,11 @@
+LA ROUE DE LA FORTUNE - 3 JOUEURS
+
+1. Créer un nouveau dépôt GitHub roue-fortune-3-joueurs.
+2. Décompresser le ZIP, téléverser les 6 fichiers à la racine du dépôt, Commit changes.
+3. Render > New > Web Service > sélectionner ce dépôt GitHub. Language Python 3 ; Build Command echo Ready ; Start Command python serveur.py ; Instance Free. Déployer.
+4. PC : ouvrir https://VOTRE-NOM.onrender.com/ et cliquer Activer les sons.
+5. Téléphone : ouvrir la même adresse suivie de /phone.
+6. Les scores sont en mémoire et peuvent disparaître si Render met le service en veille ou le redémarre.
+7. Règles : 20 énigmes, trois joueurs individuels Séverine, Jérôme, Thomas. Roue : 100, 200, 300, 500, 750, 1000 €, banqueroute, passe. Les consonnes rapportent la valeur par occurrence. Les voyelles coûtent 250 € de la manche. La banqueroute efface seulement les gains de la manche. Les gains de manche sont ajoutés au total quand une énigme est résolue.
+
+MISE A JOUR : les huit montants/cases sont maintenant affiches directement sur la roue. Remplacer public.html dans GitHub puis redéployer Render.

@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: roue-fortune-3-joueurs
+    runtime: python
+    plan: free
+    buildCommand: echo Ready
+    startCommand: python serveur.py
