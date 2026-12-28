@@ -1,82 +1,202 @@
 [
-  [
-    "Expression",
-    "METTRE LA MAIN A LA PATE"
-  ],
-  [
-    "Objet",
-    "MACHINE A LAVER"
-  ],
-  [
-    "Expression",
-    "AVOIR LE COEUR SUR LA MAIN"
-  ],
-  [
-    "Lieu",
-    "CHATEAU DE SABLE"
-  ],
-  [
-    "Expression",
-    "TOURNER SEPT FOIS SA LANGUE"
-  ],
-  [
-    "Objet",
-    "ASPIRATEUR SANS FIL"
-  ],
-  [
-    "Nature",
-    "ARC EN CIEL"
-  ],
-  [
-    "Expression",
-    "CHERCHER MIDI A QUATORZE HEURES"
-  ],
-  [
-    "Loisir",
-    "JEU DE SOCIETE"
-  ],
-  [
-    "Cuisine",
-    "TARTE AUX POMMES"
-  ],
-  [
-    "Lieu",
-    "GARE DE CHEMIN DE FER"
-  ],
-  [
-    "Expression",
-    "DONNER SA LANGUE AU CHAT"
-  ],
-  [
-    "Objet",
-    "TELECOMMANDE DE TELEVISION"
-  ],
-  [
-    "Nature",
-    "COUCHER DE SOLEIL"
-  ],
-  [
-    "Expression",
-    "PRENDRE LA POUDRE D ESCAMPETTE"
-  ],
-  [
-    "Cuisine",
-    "GATEAU AU CHOCOLAT"
-  ],
-  [
-    "Voyage",
-    "VALISE A ROULETTES"
-  ],
-  [
-    "Expression",
-    "METTRE LES PIEDS DANS LE PLAT"
-  ],
-  [
-    "Objet",
-    "BROSSE A DENTS ELECTRIQUE"
-  ],
-  [
-    "Loisir",
-    "PROMENADE EN FORET"
-  ]
+  {
+    "phrase": "METTRE LES PETITS PLATS DANS LES GRANDS",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "AVOIR LE COEUR SUR LA MAIN",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "UN CHAT DANS LA GORGE",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "FAIRE LA GRASSE MATINEE",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "UN COUP DE FOUDRE",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "LA CERISE SUR LE GATEAU",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "DONNER SA LANGUE AU CHAT",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "TOURNER AUTOUR DU POT",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "PARTIR A L AVENTURE",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UNE SOIREE INOUBLIABLE",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "LES DOUZE COUPS DE MINUIT",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "LE CHATEAU DE SABLE",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LE MARCHE DE NOEL",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "UNE BOUTEILLE A LA MER",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LE TRAIN DES VACANCES",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "LA DANSE DES CANARDS",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UN DINER AUX CHANDELLES",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UN PARAPLUIE ROUGE",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LE TOUR DU MONDE",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UN CHOCOLAT CHAUD",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LA GRANDE ROUE",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LES FEUX D ARTIFICE",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UNE MAISON DE CAMPAGNE",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LA FETE DES VOISINS",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "UN VOYAGE EN TRAIN",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LE SOLEIL SE LEVE",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UN BOUQUET DE FLEURS",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LA VIE EN ROSE",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "LE BONHEUR EST CONTAGIEUX",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UN SAC DE VOYAGE",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "LE PERE NOEL",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LA CLE DES CHAMPS",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "LE BOUT DU TUNNEL",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "LA TETE DANS LES NUAGES",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "UNE ETOILE FILANTE",
+    "category": "Expression française"
+  },
+  {
+    "phrase": "LE BAL DU SAMEDI SOIR",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "LE GRAND SAUT",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "LE PREMIER JOUR DE L ANNEE",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UN PETIT DEJEUNER AU LIT",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LA FETE DE LA MUSIQUE",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UN DINER ENTRE AMIS",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UN AIR DE VACANCES",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "LE CHANT DES OISEAUX",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "LA LUMIERE DU PHARE",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LE SECRET DU COFFRE",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "UN TOUR DE MAGIE",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LA COURSE AUX CADEAUX",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "LA NUIT DES ETOILES",
+    "category": "Vie quotidienne et fête"
+  },
+  {
+    "phrase": "UNE BOITE A MUSIQUE",
+    "category": "Objet ou lieu"
+  },
+  {
+    "phrase": "LE BONHEUR EN FAMILLE",
+    "category": "Vie quotidienne et fête"
+  }
 ]
