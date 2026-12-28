@@ -71,10 +71,19 @@ class H(BaseHTTPRequestHandler):
   data=body if isinstance(body,bytes) else json.dumps(body,ensure_ascii=False).encode('utf-8')
   self.send_response(status);self.send_header('Content-Type',typ+'; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
  def do_GET(self):
-        if self.path == '/test_bluetooth':
-            return self.send_data((ROOT/'test_bluetooth.html').read_bytes(), typ='text/html')
-  if self.path=='/api/state':
-   with lock:return self.send(view())
+  if self.path == '/test_bluetooth':
+   return self.send(
+    (ROOT/'test_bluetooth.html').read_bytes(),
+    typ='text/html'
+   )
+  if self.path in ('/', '/phone'):
+   return self.send(
+    (ROOT/('public.html' if self.path=='/' else 'phone.html')).read_bytes(),
+    typ='text/html'
+   )
+  if self.path == '/api/state':
+   with lock:
+    return self.send(view())
   return self.send({'error':'Introuvable'},404)
  def do_POST(self):
   if self.path!='/api/action':return self.send({'error':'Introuvable'},404)
