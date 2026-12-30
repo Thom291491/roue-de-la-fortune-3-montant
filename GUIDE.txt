@@ -1,1 +1,16 @@
-GitHub : déposer les cinq fichiers serveur.py, public.html, phone.html, enigmes.json, test_bluetooth.html à la racine. Render : Build Command = echo Ready ; Start Command = python serveur.py. PC : / ; tablette : /phone ; test Bluetooth : /test_bluetooth. Le Bluetooth teste la connexion GATT uniquement : aucun contrôle de couleur n’est encore implémenté. Aucun effet lumineux victoire. Ne pas exposer le jeu à des tiers : commandes sans authentification.
+QUESTIONS POUR UN CHAMPION - 500 QUESTIONS VARIÉES + BUZZERS + LUMIÈRES
+
+Fichiers du ZIP : serveur.py, public.html, phone.html, lights.html, questions.json, GUIDE.txt
+500 questions : 50 dans chacune des 10 catégories (géographie, histoire, cinéma/séries, musique, sport, sciences, animaux/nature, gastronomie, littérature/culture, culture générale). Sans exercices de calcul.
+
+GitHub : déposer ces 5 fichiers du jeu à la racine du dépôt de test.
+Render : Start Command = python serveur.py
+PC : adresse Render /
+Téléphones : adresse Render /phone
+Lenovo pour les lumières : adresse Render /lights (Chrome Android HTTPS). Connecter séparément IOTWFD8C et IOTWFD68. Garder la page ouverte.
+
+Les 5 sons spin.mp3, good.mp3, bad.mp3, bankrupt.mp3, win.mp3 ne sont pas inclus : les copier depuis le dépôt de la Roue de la Fortune à la racine du nouveau dépôt. Cliquer Activer les sons sur PC.
+
+Règles : 2 à 12 joueurs, tous les joueurs peuvent buzzer aux trois manches, points 1/2/3, 10 questions par manche. Le premier buzzer reçu verrouille les autres. Réponse orale, puis révélation et vote des autres joueurs. Tous les autres doivent voter; majorité stricte des oui pour attribuer les points. Question suivante manuelle.
+
+Limites : la sélection du prénom n'est pas authentifiée; une absence de vote bloque la question. La reconnexion se fait par interrogation répétée du serveur, pas WebSocket. Le serveur garde les scores en mémoire, perdus au redémarrage. Les lumières doivent être testées sur Lenovo; si le navigateur ferme la page /lights, le Bluetooth peut se déconnecter. La finale n'a pas encore d'indices progressifs.
